@@ -1,0 +1,53 @@
+{
+  "name": "Kutch",
+  "relation": 8269590,
+  "center": { "lat": 23.7, "lon": 69.97 },
+  "bbox": { "south": 22.7, "west": 68.1, "north": 24.72, "east": 71.8 },
+  "towns": [
+    { "name": "Bhuj", "lat": 23.242, "lon": 69.6669, "r": 6000 },
+    { "name": "Gandhidham", "lat": 23.0753, "lon": 70.1337, "r": 6500 },
+    { "name": "Kandla", "lat": 23.0333, "lon": 70.2167, "r": 3500 },
+    { "name": "Anjar", "lat": 23.1135, "lon": 70.026, "r": 3500 },
+    { "name": "Mandvi", "lat": 22.833, "lon": 69.355, "r": 4000 },
+    { "name": "Mundra", "lat": 22.8395, "lon": 69.7215, "r": 4500 },
+    { "name": "Bhachau", "lat": 23.296, "lon": 70.343, "r": 3000 },
+    { "name": "Rapar", "lat": 23.573, "lon": 70.646, "r": 3000 },
+    { "name": "Nakhatrana", "lat": 23.347, "lon": 69.264, "r": 2500 },
+    { "name": "Naliya", "lat": 23.26, "lon": 68.826, "r": 2500 },
+    { "name": "Samakhiali", "lat": 23.303, "lon": 70.506, "r": 2000 },
+    { "name": "Khavda", "lat": 23.845, "lon": 69.724, "r": 2000 },
+    { "name": "Dhordo", "lat": 23.783, "lon": 69.511, "r": 3500, "fixed": true },
+    { "name": "Dholavira", "lat": 23.887, "lon": 70.213, "r": 2500 },
+    { "name": "Lakhpat", "lat": 23.826, "lon": 68.778, "r": 1800 },
+    { "name": "Dayapar", "lat": 23.634, "lon": 68.902, "r": 1800 },
+    { "name": "Mata no Madh", "lat": 23.545, "lon": 68.949, "r": 1500 },
+    { "name": "Narayan Sarovar", "lat": 23.675, "lon": 68.538, "r": 2500 },
+    { "name": "Bhujodi", "lat": 23.2178, "lon": 69.7385, "r": 1500, "fixed": true },
+    { "name": "Vijay Vilas Palace", "lat": 22.8349, "lon": 69.2858, "r": 1000, "fixed": true },
+    { "name": "Bhadreshwar", "lat": 22.9105, "lon": 69.9015, "r": 1500, "fixed": true },
+    { "name": "Koday", "lat": 22.9, "lon": 69.404, "r": 1800, "fixed": true },
+    { "name": "Kalo Dungar", "lat": 23.934, "lon": 69.822, "r": 5300, "fixed": true }
+  ],
+  "hills": [
+    { "name": "Bhujia Dungar", "lat": 23.2445, "lon": 69.6905, "r": 1350, "top": 150, "viewpoint": "Sun Point" },
+    { "name": "Kalo Dungar", "lat": 23.934, "lon": 69.822, "r": 5000, "step": 40, "base": "low", "top": 455 }
+  ],
+  "landmarks": [
+    { "name": "Kutch Museum", "lat": 23.24873, "lon": 69.66629, "kind": "museum", "floors": 2 },
+    { "name": "Aina Mahal", "lat": 23.25524, "lon": 69.66871, "kind": "palace", "floors": 2 },
+    { "name": "Prag Mahal", "lat": 23.25487, "lon": 69.66838, "kind": "palace", "floors": 3, "tower": 45 },
+    { "name": "Sharad Baug Palace", "lat": 23.25176, "lon": 69.65879, "kind": "palace", "floors": 2 },
+    { "name": "Smritivan Earthquake Museum", "lat": 23.24114, "lon": 69.69481, "kind": "memorial", "floors": 2, "blocks": 150, "ponds": 1150 },
+    { "name": "Bharatiya Sanskruti Darshan Museum", "lat": 23.24215, "lon": 69.66248, "kind": "museum", "floors": 2 },
+    { "name": "Vande Mataram Memorial", "lat": 23.21885, "lon": 69.73656, "kind": "museum", "floors": 3 },
+    { "name": "Vijay Vilas Palace", "lat": 22.83409, "lon": 69.28475, "kind": "palace", "floors": 3 },
+    { "name": "Swaminarayan Temple, Bhuj", "lat": 23.24623, "lon": 69.66459, "kind": "temple" },
+    { "name": "Ashapura Mata Temple, Mata no Madh", "lat": 23.5413, "lon": 68.94876, "kind": "temple" },
+    { "name": "Koteshwar Mahadev Temple", "lat": 23.68772, "lon": 68.52767, "kind": "temple" },
+    { "name": "Jesal Toral Samadhi", "lat": 23.11857, "lon": 70.03164, "kind": "temple" },
+    { "name": "Bhadreshwar Jain Tirth", "lat": 22.91193, "lon": 69.90396, "kind": "temple" },
+    { "name": "72 Jinalaya, Koday", "lat": 22.8998, "lon": 69.41369, "kind": "temple" },
+    { "name": "Lakhpat Gurdwara Sahib", "lat": 23.82614, "lon": 68.77869, "kind": "gurdwara" },
+    { "name": "Dattatreya Temple, Kalo Dungar", "lat": 23.9367, "lon": 69.81436, "kind": "temple" }
+  ]
+}

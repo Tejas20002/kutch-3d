@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Kutch 3D – explore the whole Kutch district in 3D</title>
+    <meta name="description" content="Explore Kutch, Gujarat in 3D: the Great Rann, the coast, every main road and railway, and 22 towns and villages with all their buildings, from Bhuj and Gandhidham to Lakhpat and Dholavira. Search any town, village, road or shop. Built from open map data." />
+    <meta name="keywords" content="Kutch, Kachchh, Kutch 3D map, Bhuj, Gandhidham, Mandvi, Mundra, Rann of Kutch, White Rann, Dholavira, Gujarat, 3D map" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#d9480f" />
+    <meta name="geo.region" content="IN-GJ" />
+    <meta name="geo.placename" content="Kutch" />
+    <meta name="geo.position" content="23.70;69.97" />
+    <meta name="ICBM" content="23.70, 69.97" />
+    <link rel="canonical" href="%SITE_URL%/" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph: WhatsApp, Facebook, LinkedIn, Slack, Discord -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kutch 3D" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="%SITE_URL%/" />
+    <meta property="og:title" content="Kutch in 3D" />
+    <meta property="og:description" content="The whole Kutch district in your browser: the Great Rann, the coast, every main road, and 22 towns and villages with all their buildings." />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Kutch 3D",
+        "url": "%SITE_URL%/",
+        "description": "Interactive 3D map of Kutch district, Gujarat: the Rann, coast, roads, railways and 22 towns and villages with all their buildings, with search and the best places to see.",
+        "applicationCategory": "TravelApplication",
+        "operatingSystem": "Any (web browser with WebGL)",
+        "isAccessibleForFree": true,
+        "about": { "@type": "AdministrativeArea", "name": "Kutch district", "geo": { "@type": "GeoCoordinates", "latitude": 23.7, "longitude": 69.97 } }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <!-- shown to search engines and before the app starts; React replaces it -->
+      <main style="font-family: system-ui, sans-serif; max-width: 640px; margin: 15vh auto; padding: 0 24px; color: #333">
+        <h1>Kutch 3D</h1>
+        <p>An interactive 3D map of Kutch district, Gujarat: the Great Rann and the Little Rann, the coast and mangroves of the Gulf of Kutch, every main road and railway, and 22 towns and villages with all their buildings, from Bhuj, Gandhidham and Mandvi to Lakhpat and Dholavira.</p>
+        <p>Search any town, village, road or shop. Built from Overture Maps and OpenStreetMap data.</p>
+        <noscript><p>Turn on JavaScript to explore the 3D map.</p></noscript>
+      </main>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
